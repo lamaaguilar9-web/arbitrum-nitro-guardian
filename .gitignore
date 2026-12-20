@@ -1,3 +1,16 @@
 __pycache__/
 *.pyc
 dashboard.log
+
+# Environment, secrets, local databases & logs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*keypair*.json
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
